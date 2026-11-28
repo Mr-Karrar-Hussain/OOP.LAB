@@ -15,6 +15,7 @@ class base
    
       ~base();
 };
+ostream& operator<<(ostream&, const base&);
 class derived1:public base
 {
     private:
@@ -27,6 +28,7 @@ class derived1:public base
     int getd1_variable()const;
     ~derived1();
 };
+ostream& operator<<(ostream&  ,const derived1&);
 class derived2:public derived1
 {
     private:

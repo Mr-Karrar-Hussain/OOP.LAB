@@ -23,6 +23,13 @@ int base::getb_variable()const{
   {
   cout<<"base destructor "<<endl;
   }
+ostream& operator<<(ostream& os,  const base& obj){
+    return os<<obj.getb_variable()<<"  ";
+}
+
+
+
+
   derived1::derived1(int a,int b):base(a){
     d1_variable=b;
   }
@@ -38,7 +45,9 @@ derived1::derived1(const derived1 & rhs):base(rhs){
  }
   derived1& derived1::operator=(const derived1 & rhs)
   {if(this!=&rhs){
-    base::operator=(rhs);
+    static_cast<base&>(*this)=rhs;
+
+    // base::operator=(rhs);
     d1_variable=rhs.d1_variable;
   }
   return *this;
@@ -46,6 +55,10 @@ derived1::derived1(const derived1 & rhs):base(rhs){
 derived1::~derived1()
 {
     cout<<"derived1 destructor"<<endl;
+}
+ostream& operator<<(ostream& os,const derived1& obj){
+     os<<static_cast<const base&>(obj);
+    return os<<obj.getd1_variable()<<"   ";
 }
 derived2::derived2(int a,int b,int c):derived1(a,b){
     d2_variable=c;
@@ -62,7 +75,8 @@ derived2::derived2(const derived2 & rhs):derived1(rhs){
  }
   derived2& derived2::operator=(const derived2 & rhs)
   {if(this!=&rhs){
-    derived1::operator=(rhs);
+    // derived1::operator=(rhs);
+    static_cast<derived1&>(*this)=rhs;
     d2_variable=rhs.d2_variable;
   }
   return *this;
@@ -71,8 +85,9 @@ derived2::~derived2()
 {
     cout<<"derived2 destructor"<<endl;
 }
-ostream& operator<<(ostream& os, const derived2& obj) {
-    return os << obj.getb_variable() << " "
-              << obj.getd1_variable() << " "
-              << obj.getd2_variable();
+      ostream& operator<<(ostream& out,const derived2& obj){
+    out << static_cast<const  derived1&>(obj);
+    return out<<obj.getd2_variable()<<"  ";
+
+
 }

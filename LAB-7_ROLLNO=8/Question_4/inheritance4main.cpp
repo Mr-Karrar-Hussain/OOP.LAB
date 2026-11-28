@@ -2,14 +2,16 @@
 #include"inheritance4.h"
 using namespace std;
 int main(){
-	    derived2 d2(10, 20, 30);
-	    derived2 d3 {d2};
-cout << d2 <<endl;
-cout << d3 <<endl;
-
+	    base d1(100);
+	    derived1 d2(10, 20);
+	    derived2 d3 (10, 101 ,30);
+		derived2 d4{d3};
+cout << " d2 :"<<d2 <<"  " <<endl;
+cout <<"  d3 :"<< d3 <<endl;
+cout<<"   d1 :"<< d1<<endl;
 d3.setd2_variable(-12);
-d2 = d3;
-cout << d2 << endl;
+d4 = d3;
+cout << d4 << endl;
 
 return 0;
 }
