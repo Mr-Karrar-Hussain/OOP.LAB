@@ -1,4 +1,4 @@
-#include "DArray1.h"
+#include "Array_class.h"
 DArray::DArray()
 {
     arr = nullptr;
