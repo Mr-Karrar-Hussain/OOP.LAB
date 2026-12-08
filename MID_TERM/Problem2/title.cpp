@@ -43,4 +43,5 @@ void TitleName::print()const{
 }
 TitleName::~TitleName(){
     delete[]title;
+    cout<<"title D"<<endl;
 }

@@ -11,6 +11,6 @@ TitleName(const char*,const char*,char,const char*);
 TitleName(const TitleName &);
 void setTitle(const char*);
 virtual void print() const;
-~TitleName();
+virtual ~TitleName();
 };
 #endif

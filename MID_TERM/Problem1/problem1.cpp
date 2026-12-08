@@ -48,4 +48,5 @@ cout<<firstname<<' '<<middlename<<' '<<lastname<<' ';
 Name::~Name(){
     delete[] firstname;
     delete[] lastname;
+    cout<<"base D"<<endl;
 }

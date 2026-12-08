@@ -44,4 +44,5 @@ void fullname::print()const{
 }
 fullname::~fullname(){
     delete[]F_name;
+    cout<<"FullName D"<<endl;
 }

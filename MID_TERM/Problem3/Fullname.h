@@ -11,7 +11,7 @@ class fullname:public TitleName
  fullname(const char*,const char*,char,const char*,const char*);
 fullname(const fullname &);
 void sethonour(const char*);
-void print() const;
-~fullname();
+ virtual void print() const;
+virtual ~fullname();
 };
 #endif

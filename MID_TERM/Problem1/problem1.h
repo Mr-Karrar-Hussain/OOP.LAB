@@ -16,7 +16,7 @@ class Name
      Name(const Name& );
     Name& operator=(const Name& );
    virtual  void print()const;
-    ~Name();
+   virtual ~Name();
     
 };
 #endif
