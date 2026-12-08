@@ -21,3 +21,6 @@ void A::print(){
  }
     cout << endl;
 }
+A::~A(){
+    delete[]cptr;
+}

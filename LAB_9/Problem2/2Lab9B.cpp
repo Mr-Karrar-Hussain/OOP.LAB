@@ -20,3 +20,6 @@ void B::print(){
     }
     cout<<endl;
 }
+B::~B(){
+    delete[]cptr;
+}

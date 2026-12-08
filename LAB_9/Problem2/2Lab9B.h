@@ -8,6 +8,6 @@ class B {
     virtual  void print ();
 public:
 B(const char*);
-
+~B();
 };
 #endif

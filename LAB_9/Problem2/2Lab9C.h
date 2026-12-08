@@ -9,5 +9,6 @@ char* cptr;
    public:
    C(const char *,const char*, const char *);
      void print (); 
+     ~C();
 };
 #endif
