@@ -12,7 +12,7 @@ double F_employ::getmonthlysalary(){
     return "Full Time employ ";
   }
   void F_employ:: display(){
-   employs::display();
+ employs::display();
     cout<<"Monthly Salary: "<<calculatemonthlysalary()<<endl;
     cout<<"Employ Category: "<<employeecategry()<<endl;
   }

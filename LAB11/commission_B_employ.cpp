@@ -4,7 +4,7 @@
     totalsales=ts;
   }
    double c_employ::calculatemonthlysalary(){
-    return salary+totalsales*10/100;
+    return salary+totalsales*0.1;
    }
    Mystring c_employ::employeecategry(){
     return "Commission Base employ ";

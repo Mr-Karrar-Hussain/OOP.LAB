@@ -15,12 +15,12 @@ int main()
     employees[0] = &e1;
     employees[1] = &e2;
     employees[2] = &e3;
-    double totalPayroll{};
+    double totalPay{};
     for (int i = 0; i < 3; i++)
     {
         employees[i]->display();
-        totalPayroll += employees[i]->calculatemonthlysalary();
+        totalPay += employees[i]->calculatemonthlysalary();
     }
-    cout << "total company payroll:Rs." << totalPayroll << endl;
+    cout << "total company pay:Rs."<<totalPay<<endl;
     return 0;
 }

@@ -17,9 +17,8 @@ Mystring employs::employeecategry(){
     return "Employ";
 }
 void employs::display(){
-    cout<<"Employ ID: " << ID << endl;
-    cout<<"Employ Name: " << name << endl;
+    cout<<"Employ ID: "<<ID<<endl;
+    cout<<"Employ Name: "<<name<<endl;
 }
-employs::~employs(){
-    
+employs::~employs(){  
 }
